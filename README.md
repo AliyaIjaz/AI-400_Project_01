@@ -1,6 +1,7 @@
 # Task Manager API
 
 A RESTful API for task management built with FastAPI, SQLModel, and PostgreSQL.
+YouTube link showing working api. https://youtu.be/hCL7WbmDqVI
 
 ## Features
 
@@ -254,5 +255,4 @@ This project is for educational purposes.
 ## Author
 
 Built with FastAPI, SQLModel, and pytest following best practices.
-YouTube link showing working api.
-https://youtu.be/hCL7WbmDqVI
+
